@@ -26,6 +26,10 @@ Written for [SoftwareSolutions.net](https://softwaresolutions.net/), a site with
 - [Microcopy: The Small Words That Guide Your Users](web-development/micro-copy.md)
 - [Let's Encrypt Certificates: Free HTTPS for Your Website](web-development/lets-encrypt.md)
 - [A Website Owner's Guide to Running a Site Well](web-development/website-owner-hub.md)
+- [Web Analytics for Beginners: Reading Visits Without Getting Lost](web-development/analytics.md)
+- [Setting Up a Business Email Address That Looks Professional](web-development/set-up-business-email-address.md)
+- [Picking a Domain Name That Works for Your Brand](web-development/choose-domain-name-for-website.md)
+- [Comparing Cloud Providers for a Small Business](web-development/cloud-provider-comparison-small-business.md)
 
 ## Search engine basics
 
@@ -88,6 +92,10 @@ Written for [SoftwareSolutions.net](https://softwaresolutions.net/), a site with
 - [Bandwidth Explained: What It Means for Your Website and Your Internet](computer-help/bandwidth.md)
 - [Converting WebP Back to JPG: Compatibility and Quality Tips](computer-help/convert-webp-back-to-jpg.md)
 - [Google Search Operators: Finding Exactly What You Need](computer-help/google-search-operators.md)
+- [Gmail Keyboard Shortcuts: A Quick Reference for Faster Email](computer-help/gmail-shortcuts-reference.md)
+- [Video Basics: From Resolution to Export, in Plain Language](computer-help/learn-video-basics-path.md)
+- [A Free Tool Stack for Better Photos and Quicker Editing](computer-help/tool-stack-photography.md)
+- [Units and Conversions Made Simple: A Learning Path](computer-help/learn-units-and-conversions-path.md)
 
 ## Corrections
 
