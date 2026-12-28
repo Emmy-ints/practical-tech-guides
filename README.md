@@ -24,6 +24,7 @@ Written for [SoftwareSolutions.net](https://softwaresolutions.net/), a site with
 - [AVIF Images: Smaller Files for a Faster Website](web-development/compress-images-to-avif.md)
 - [Compressing a Folder of Images in One Go](web-development/compress-many-images-at-once.md)
 - [Microcopy: The Small Words That Guide Your Users](web-development/micro-copy.md)
+- [How to Write Instructions People Can Actually Follow](web-development/writing-clear-instructions.md)
 - [Let's Encrypt Certificates: Free HTTPS for Your Website](web-development/lets-encrypt.md)
 - [A Website Owner's Guide to Running a Site Well](web-development/website-owner-hub.md)
 - [Web Analytics for Beginners: Reading Visits Without Getting Lost](web-development/analytics.md)
